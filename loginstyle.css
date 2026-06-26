@@ -1,0 +1,119 @@
+body {
+      background:url('loginbg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* full screen height */
+      margin: 0;
+    }
+
+body::before{
+  content: "";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(2px);
+  z-index:-1;
+}
+
+.top-nav i {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color:white;
+    
+}
+
+.home-link {
+    text-decoration: none;
+    font-size: 14px;
+    color:black; /* Blue link */
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.home-link:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+
+.login-box {
+      background:rgba(255,255,255,0.4);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 15px rgba(42, 40, 40, 0.5);
+      width: 300px;
+      text-align: center;
+    }
+
+.login-box h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+.login-box input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+.input-box{
+      position:relative;
+      margin-bottom: 20px;
+    }
+
+
+.input-box input{
+  width: 75%;
+  padding: 10px 40px 10px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}    
+  
+.input-box i {
+      position:absolute;
+      top: 30px;
+      justify-content: center;
+      align-items: center;
+      right: 25px;
+      transform: translateY(-50%);
+      color: #888;
+    }
+
+.login-box button {
+      width: 75%;
+      padding: 10px;
+      padding-top:10px;
+      background: #007bff;
+      border: none;
+      color: white;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+.login-box button:hover {
+      background: #0056b3;
+    }    
+
+p{
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+pre{
+  font-size:0.9rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+a{
+  text-decoration: none;
+}

@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    background:url('registerationbg.jpg') no-repeat center center fixed ;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 107vh;
+    margin: 0;
+}
+
+body::before{
+    content: "";
+    position: absolute;
+    top:0; height:100%;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter:blur(2px);
+    z-index:-1;
+}
+
+.top-nav i {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color:white;
+    
+}
+
+.home-link {
+    text-decoration: none;
+    font-size: 14px;
+    color:black/* Blue link */
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.home-link:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
+
+.form-container {
+    background: rgba(255, 255,255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(8px);
+    padding:25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left:50px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(41, 38, 38, 0.1);
+    width: 400px;
+    height:600px;    
+}
+
+h2 {
+    text-align:center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 8px 0 5px;
+    font-weight: bold;
+}  
+
+input {
+    width: 75%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    
+}
+
+/* Basic styling for the tooltip container */
+.tooltip-container {
+    position: relative; /* This is crucial for positioning the icon */
+    display: inline-block;
+}
+
+/* Style for the help icon */
+.tooltip-icon {
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #337ab7; /* Your primary color */
+    border-radius: 50%; /* Makes it a perfect circle */
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    cursor: help; /* Changes cursor to a question mark */
+    position: absolute;
+    right: -25px; /* Adjust this to position it next to the field */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Hide the default tooltip and create a custom one with CSS */
+.tooltip-icon:hover::before {
+    content: attr(title); /* Displays the text from the title attribute */
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap; /* Prevents the text from wrapping */
+    background-color: #333;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    z-index: 100;
+}
+
+.tooltip-icon:hover::after {
+    content: '';
+    position: absolute;
+    bottom: 115%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent; /* Creates the little triangle below the tooltip */
+    z-index: 100;
+}
+
+button {
+    width: 80%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/*.success-message {
+    margin-top: 20px;
+    padding-right:20px;
+    text-align:center;
+    color: rgb(14, 15, 14);
+    font-weight: bold;
+    text-align: left;
+}
+*/
+.page-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ddd;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #ccc;
+}

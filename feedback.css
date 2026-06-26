@@ -1,0 +1,81 @@
+body {
+            background:url('feedback.jpg') no-repeat center center/cover;
+            position: relative;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        
+    }
+
+body::before{
+    content: " ";
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index:-1;
+}
+
+.top-nav i {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color:white;   
+}
+
+
+.feedback-container {
+            background:rgba(255,255,255,0.8);
+            padding: 20px;
+            border: 2px solid #000;
+            border-radius: 10%;
+            width: 320px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.7);
+        
+        }
+
+.feedback-container h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color:black;
+        }
+.feedback-container textarea {
+            width: 85%;
+            height: 100px;
+            padding: 20px;
+            font-size: 16px;
+            border: 1px solid black;
+            border-radius: 4px;
+            resize: none;
+            color:black
+        }
+
+.feedback-container input[type="submit"] {
+            display: block;
+            margin: 15px auto 0;
+            background: #061558c9;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 4px;
+        }
+.feedback-container input[type="submit"]:hover {
+            background:#310ff0;
+        }
+
+.page-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #bbb5b5;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #ccc;
+}
